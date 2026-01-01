@@ -1,0 +1,115 @@
+@define-color bg #282A36;
+@define-color txt #F8F8F2;
+@define-color green #99ffcc;
+@define-color yellow #ffffcc;
+@define-color alt_line #44475A;
+
+* {
+  font-size: 12px;
+  font-family: "ubuntu-nerd";
+}
+
+window#waybar {
+    background: rgba(0,0,0,0);
+}
+
+#battery {
+  margin: 3px 0px 3px 0px;
+  background: @bg;
+  padding: 5px;
+  color: @txt;
+}
+
+#custom-quit {
+  margin: 3px 3px 3px 0px;
+  padding: 5px 7px 5px 5px;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border-right: 2px solid @bg;
+  border-top: 2px solid @bg;
+  border-bottom: 2px solid @bg;
+  background: red;
+  color: #FFF;
+}
+
+#clock {
+  margin: 3px 0px 3px 3px;
+  padding: 5px;
+  color: @txt;
+  background: @bg;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  color: @txt;
+}
+
+#custom-keyboard {
+  background: @bg;
+  color: @txt;
+  padding: 5px 5px 5px 7px;
+  margin: 3px 0px 3px 3px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+#custom-media {
+  padding:  0px 6px 0px 6px;
+  margin: 3px;
+  border-radius: 10px;
+  border-style: solid;
+  background: @bg;
+  color: @txt;
+}
+
+#custom-media.playing {
+  background: @green;
+  color: @alt_line;
+}
+
+#custom-media.paused {
+  background: @yellow;
+  color: @alt_line;
+}
+
+#pulseaudio {
+  margin: 3px 3px 3px 0px;
+  padding: 5px 7px 5px 5px;
+  background: @bg;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  color: @txt;
+}
+
+#network {
+  background: @bg;
+  color: @txt;
+  margin: 3px 0px 3px 0px;
+  padding: 5px;
+}
+
+#custom-mediaplayer
+{
+  padding:  0px 6px 0px 6px;
+  margin: 3px;
+  border-radius: 10px;
+  border-style: solid;
+  color: @txt;
+}
+
+#tray {
+  padding:  0px 6px 0px 6px;
+  margin: 3px;
+  border-radius: 10px;
+  border-style: solid;
+  background: @bg;
+  color: @txt;
+}
+
+#language {
+  padding:  0px 6px 0px 6px;
+  margin: 3px;
+  border-radius: 10px;
+  border-style: solid;
+  background: @bg;
+  color: @txt;
+}
+@import "./waybar-mediaplayer/src/style.css";

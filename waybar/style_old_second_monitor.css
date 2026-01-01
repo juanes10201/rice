@@ -1,0 +1,170 @@
+@define-color bg            #12251F;
+@define-color txt           #A7D1C6;
+@define-color green         #498379;
+@define-color yellow        #ECE1CB;
+@define-color alt_line      #15342B;
+
+@define-color bg_alt        #1C172F;
+@define-color txt_alt       #7A99DC;
+@define-color green_alt     #8343A4;
+@define-color yellow_alt    #763448;
+@define-color alt_line_alt  #252F83;
+
+* {
+  font-size: 12px;
+  font-family: "ubuntu-nerd";
+}
+
+#workspaces button.urgent{
+  padding:  0px 6px 0px 6px;
+  margin: 3px;
+  border-radius: 10px;
+  border-style: solid;
+  background: @yellow;
+  color: @bg;
+}
+
+#workspaces button.active{
+  padding:  0px 6px 0px 6px;
+  margin: 3px;
+  border-radius: 10px;
+  border-style: solid;
+  background: @alt_line;
+  color: @green;
+}
+
+#workspaces button{
+  padding:  0px 6px 0px 6px;
+  margin: 3px;
+  border-radius: 10px;
+  border-style: solid;
+  background: @bg;
+  color: @txt;
+}
+
+#workspaces {
+  padding:  0px 6px 0px 6px;
+  margin: 3px;
+  border-radius: 10px;
+  border-style: solid;
+  background: @bg;
+  color: @txt;
+}
+
+#cava {
+  padding:  0px 6px 0px 6px;
+  margin: 3px;
+  border-radius: 10px;
+  border-style: solid;
+  background: @bg_alt;
+  color: @txt_alt;
+}
+
+window#waybar {
+    background: rgba(0,0,0,0);
+}
+
+#battery {
+  margin: 3px 0px 3px 0px;
+  background: @bg;
+  padding: 5px;
+  color: @txt;
+}
+
+#custom-quit {
+  margin: 3px 3px 3px 0px;
+  padding: 5px 7px 5px 5px;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border-right: 2px solid @bg;
+  border-top: 2px solid @bg;
+  border-bottom: 2px solid @bg;
+  background: red;
+  color: #FFF;
+}
+
+#clock {
+  margin: 3px 0px 3px 3px;
+  padding: 5px;
+  color: @txt;
+  background: @bg;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+#user {
+  color: @green;
+}
+
+#custom-keyboard {
+  background: @bg;
+  color: @txt;
+  padding: 5px 5px 5px 7px;
+  margin: 3px 0px 3px 3px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+#pulseaudio {
+  margin: 3px 3px 3px 0px;
+  padding: 5px 7px 5px 5px;
+  background: @bg;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  color: @txt;
+}
+
+#network {
+  background: @bg;
+  color: @txt;
+  margin: 3px 0px 3px 0px;
+  padding: 5px;
+}
+
+#custom-mediaplayer
+{
+  padding:  0px 6px 0px 6px;
+  margin: 3px;
+  border-radius: 10px;
+  border-style: solid;
+  color: @txt;
+}
+
+#tray {
+  padding:  0px 6px 0px 6px;
+  margin: 3px;
+  border-radius: 10px;
+  border-style: solid;
+  background: @bg;
+  color: @txt;
+}
+
+#language {
+  padding:  0px 6px 0px 6px;
+  margin: 3px;
+  border-radius: 10px;
+  border-style: solid;
+  background: @bg;
+  color: @txt;
+}
+
+#custom-media {
+  padding:  0px 6px 0px 6px;
+  margin: 3px;
+  border-radius: 10px;
+  border-style: solid;
+  background: @bg;
+  color: @txt;
+}
+
+#custom-media.playing {
+  background: @green;
+  color: @alt_line;
+}
+
+#custom-media.paused {
+  background: @yellow;
+  color: @alt_line;
+}
+
+@import "./waybar-mediaplayer/src/style.css";
